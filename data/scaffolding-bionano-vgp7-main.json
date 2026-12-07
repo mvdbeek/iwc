@@ -1223,6 +1223,8 @@
     "updated": "2026-08-24T00:00:00",
     "trsID": "#workflow/github.com/iwc-workflows/Scaffolding-Bionano-VGP7/main",
     "iwcID": "scaffolding-bionano-vgp7-main",
+    "workflowFile": "scaffolding-bionano-vgp7-main.ga",
+    "testFile": "scaffolding-bionano-vgp7-main-tests.yml",
     "repoPath": "./workflows/VGP-assembly-v2/Scaffolding-Bionano-VGP7",
     "dockstore_id": 24239,
     "categories": [
@@ -1239,7 +1241,9 @@
         "GFA 1",
         "PNG",
         "Nucleic acid sequence",
-        "Plot"
+        "Plot",
+        "Sequence assembly",
+        "Sequence assembly report"
     ],
     "collections": [
         "Vertebrate Genome Project"

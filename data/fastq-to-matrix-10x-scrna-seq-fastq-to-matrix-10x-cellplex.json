@@ -2314,6 +2314,8 @@
     "updated": "2026-09-07T00:00:00",
     "trsID": "#workflow/github.com/iwc-workflows/fastq-to-matrix-10x/scrna-seq-fastq-to-matrix-10x-cellplex",
     "iwcID": "fastq-to-matrix-10x-scrna-seq-fastq-to-matrix-10x-cellplex",
+    "workflowFile": "fastq-to-matrix-10x-scrna-seq-fastq-to-matrix-10x-cellplex.ga",
+    "testFile": "fastq-to-matrix-10x-scrna-seq-fastq-to-matrix-10x-cellplex-tests.yml",
     "repoPath": "./workflows/scRNAseq/fastq-to-matrix-10x",
     "dockstore_id": 24781,
     "categories": [
@@ -2324,6 +2326,7 @@
         "Read summarization",
         "RNA-Seq analysis",
         "Sequencing quality control",
+        "UMI deduplication",
         "Gene expression",
         "RNA-Seq",
         "Sequence analysis",
@@ -2336,6 +2339,7 @@
         "Short-read sequencing data",
         "MTX",
         "PNG",
+        "Cell barcode and UMI data",
         "Count matrix",
         "Quality control report",
         "Single-cell count matrix"

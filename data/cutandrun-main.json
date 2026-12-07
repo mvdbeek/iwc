@@ -900,21 +900,29 @@
     "updated": "2026-09-07T00:00:00",
     "trsID": "#workflow/github.com/iwc-workflows/cutandrun/main",
     "iwcID": "cutandrun-main",
+    "workflowFile": "cutandrun-main.ga",
+    "testFile": "cutandrun-main-tests.yml",
     "repoPath": "./workflows/epigenetics/cutandrun",
     "dockstore_id": 19825,
     "categories": [
+        "Genome visualization",
         "Peak calling",
         "ChIP-seq",
         "Epigenomics",
         "Transcription factors and regulatory sites",
         "ebwt",
+        "FASTQ",
+        "FASTQ-illumina",
+        "FASTQ-sanger",
+        "Genome index",
         "Short-read sequencing data",
         "BAM",
         "bedgraph",
         "bigWig",
         "xls",
         "ChIP-seq peak data",
-        "Quality control report"
+        "Quality control report",
+        "Report"
     ],
     "collections": [
         "Epigenetics"
